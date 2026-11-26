@@ -6,9 +6,9 @@
 }
 
 body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: #f3f4f6;
-    color: #1f2937;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -17,10 +17,10 @@ body {
 
 /* Header */
 header {
-    background-color: #2563eb;
-    color: white;
+    background-color: #2b5c8f;
+    color: #ffffff;
     padding: 1rem;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
 }
 
 header h1 {
@@ -35,7 +35,7 @@ header h1 {
     align-items: center;
     margin-top: 0.75rem;
     font-size: 0.875rem;
-    background-color: #1d4ed8;
+    background-color: #234b75;
     padding: 0.5rem 0.75rem;
     border-radius: 0.375rem;
 }
@@ -55,15 +55,16 @@ main {
 
 /* Tarjeta de selección de ruta */
 .card-route {
-    background: white;
+    background: #ffffff;
     padding: 1rem;
     border-radius: 0.75rem;
-    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    border: 1px solid #e9ecef;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 .card-route h2 {
     font-size: 0.95rem;
-    color: #4b5563;
+    color: #555;
     margin-bottom: 0.5rem;
     font-weight: 600;
 }
@@ -71,11 +72,16 @@ main {
 select {
     width: 100%;
     padding: 0.75rem;
-    border: 1px solid #d1d5db;
+    border: 1px solid #ccc;
     border-radius: 0.5rem;
-    background-color: #f9fafb;
+    background-color: #f8f9fa;
     font-size: 1rem;
-    color: #1f2937;
+    color: #222;
+    outline: none;
+}
+
+select:focus {
+    border-color: #2b5c8f;
 }
 
 /* Panel de Control / Botones Grandes */
@@ -93,7 +99,7 @@ select {
     font-size: 1.25rem;
     border: none;
     cursor: pointer;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     transition: transform 0.1s ease, background-color 0.2s;
 }
 
@@ -102,21 +108,21 @@ select {
 }
 
 .btn-start {
-    background-color: #16a34a;
-    color: white;
+    background-color: #27ae60;
+    color: #ffffff;
 }
 
 .btn-start:hover {
-    background-color: #15803d;
+    background-color: #219150;
 }
 
 .btn-end {
-    background-color: #ef4444;
-    color: white;
+    background-color: #2b5c8f;
+    color: #ffffff;
 }
 
 .btn-end:hover {
-    background-color: #dc2626;
+    background-color: #234b75;
 }
 
 .btn-action:disabled {
@@ -126,21 +132,24 @@ select {
 
 /* Consola de Log */
 .log-box {
-    background-color: #111827;
-    color: #4ade80;
+    background-color: #ffffff;
+    color: #27ae60;
+    border: 1px solid #e9ecef;
     padding: 0.75rem;
     border-radius: 0.5rem;
     font-size: 0.75rem;
     font-family: monospace;
     height: 110px;
     overflow-y: auto;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
 }
 
 /* Footer */
 footer {
-    background-color: #e5e7eb;
+    background-color: #ffffff;
+    border-top: 1px solid #e9ecef;
     text-align: center;
     padding: 0.5rem;
     font-size: 0.75rem;
-    color: #4b5563;
+    color: #666;
 }
